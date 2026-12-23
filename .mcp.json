@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "hypepaper": { "type": "http", "url": "https://api.hypepaper.app/api/v1/mcp/oauth" }
+  }
+}

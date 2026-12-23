@@ -1,0 +1,24 @@
+{
+  "name": "hypepaper",
+  "version": "1.0.0",
+  "description": "Find the strongest recent AI and computer science papers on a problem, with links to every source.",
+  "author": {
+    "name": "HypePaper",
+    "email": "support@hypepaper.app",
+    "url": "https://hypepaper.app"
+  },
+  "homepage": "https://hypepaper.app/docs/mcp",
+  "license": "MIT",
+  "keywords": [
+    "research",
+    "papers",
+    "arxiv",
+    "benchmarks",
+    "state-of-the-art",
+    "literature-review"
+  ],
+  "privacyPolicyUrl": "https://hypepaper.app/privacy",
+  "termsOfServiceUrl": "https://hypepaper.app/terms",
+  "documentationUrl": "https://hypepaper.app/docs/mcp",
+  "supportUrl": "https://hypepaper.app/contact"
+}
