@@ -25,7 +25,7 @@ Hermes Agent:
 hermes plugins install https://github.com/ca1773130n/hypepaper-plugin
 ```
 
-Kiro: open the Powers panel, choose **Add Custom Power**, then **Import power from GitHub**, and paste:
+Kiro: open the Powers panel, choose **Add Custom Power**, then **Import power from a repository URL** (older versions: **Import power from GitHub**), and paste:
 
 ```
 https://github.com/ca1773130n/hypepaper-plugin
