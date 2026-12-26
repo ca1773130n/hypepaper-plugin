@@ -35,6 +35,10 @@ The first time it is used, your browser opens so you can sign in to HypePaper. A
 
 ## What it sends
 
-Your assistant sends HypePaper the search words, paper ids and questions it needs for your request. Nothing runs on your computer: the plugin is one connection to `api.hypepaper.app` and one short instruction file that tells your assistant when to use it. Most tools only read. Three of them (`sota_alarm_watch`, `sota_alarm_unwatch`, `sota_alarm_ack`) change the benchmark watches in your HypePaper account. Most tool calls use your account's monthly credits. See the [privacy policy](https://hypepaper.app/privacy) and [terms](https://hypepaper.app/terms).
+Your assistant sends HypePaper the search words, paper ids and questions it needs for your request. Nothing runs on your computer: the plugin is one connection to `api.hypepaper.app` and one short instruction file that tells your assistant when to use it. Most tools only read. Five save something in your HypePaper account: `sota_alarm_watch`, `sota_alarm_unwatch` and `sota_alarm_ack` change your benchmark watches, and `library_synthesize_papers` and `library_compare_methods` save a note in your library.
+
+Most tool calls use your account's monthly credits. Every tool works on the free plan, which has 100 credits a month; paid plans have more. Answers written by HypePaper's AI cost extra credits.
+
+See the [privacy policy](https://hypepaper.app/privacy) and [terms](https://hypepaper.app/terms).
 
 Setup guide: https://hypepaper.app/docs/mcp. Questions: support@hypepaper.app
