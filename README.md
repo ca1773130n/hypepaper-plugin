@@ -25,6 +25,12 @@ Hermes Agent:
 hermes plugins install https://github.com/ca1773130n/hypepaper-plugin
 ```
 
+Cursor: clone the repository into your local plugins folder, then restart Cursor:
+
+```
+git clone https://github.com/ca1773130n/hypepaper-plugin ~/.cursor/plugins/local/hypepaper
+```
+
 Kiro: open the Powers panel, choose **Add Custom Power**, then **Import power from a repository URL** (older versions: **Import power from GitHub**), and paste:
 
 ```
