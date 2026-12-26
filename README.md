@@ -19,6 +19,12 @@ Gemini CLI:
 gemini extensions install https://github.com/ca1773130n/hypepaper-plugin
 ```
 
+Hermes Agent:
+
+```
+hermes plugins install https://github.com/ca1773130n/hypepaper-plugin
+```
+
 The first time it is used, your browser opens so you can sign in to HypePaper. A free account works.
 
 ## Try asking
@@ -29,6 +35,6 @@ The first time it is used, your browser opens so you can sign in to HypePaper. A
 
 ## What it sends
 
-Your assistant sends HypePaper the search words, paper ids and questions it needs for your request. Nothing runs on your computer: the plugin is one connection to `api.hypepaper.app` and one short instruction file that tells your assistant when to use it. See the [privacy policy](https://hypepaper.app/privacy) and [terms](https://hypepaper.app/terms).
+Your assistant sends HypePaper the search words, paper ids and questions it needs for your request. Nothing runs on your computer: the plugin is one connection to `api.hypepaper.app` and one short instruction file that tells your assistant when to use it. Most tools only read. Three of them (`sota_alarm_watch`, `sota_alarm_unwatch`, `sota_alarm_ack`) change the benchmark watches in your HypePaper account. Most tool calls use your account's monthly credits. See the [privacy policy](https://hypepaper.app/privacy) and [terms](https://hypepaper.app/terms).
 
 Setup guide: https://hypepaper.app/docs/mcp. Questions: support@hypepaper.app

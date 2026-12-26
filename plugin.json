@@ -1,0 +1,24 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "hypepaper",
+  "version": "1.0.0",
+  "description": "Find the strongest recent AI and computer science papers on a problem, with links to every source.",
+  "author": {
+    "name": "HypePaper",
+    "email": "support@hypepaper.app",
+    "url": "https://hypepaper.app"
+  },
+  "homepage": "https://hypepaper.app/docs/mcp",
+  "repository": "https://github.com/ca1773130n/hypepaper-plugin",
+  "license": "MIT",
+  "keywords": ["research", "papers", "arxiv", "benchmarks", "mcp"],
+  "extensions": {
+    "com.nousresearch.hermes": {
+      "servers": {
+        "hypepaper": {
+          "trust": "untrusted"
+        }
+      }
+    }
+  }
+}
