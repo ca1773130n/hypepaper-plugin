@@ -25,6 +25,12 @@ Hermes Agent:
 hermes plugins install https://github.com/ca1773130n/hypepaper-plugin
 ```
 
+Kiro: open the Powers panel, choose **Add Custom Power**, then **Import power from GitHub**, and paste:
+
+```
+https://github.com/ca1773130n/hypepaper-plugin
+```
+
 The first time it is used, your browser opens so you can sign in to HypePaper. A free account works.
 
 ## Try asking
