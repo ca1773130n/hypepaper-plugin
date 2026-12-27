@@ -1,6 +1,9 @@
 ---
 name: find-papers
 description: Find and compare AI and computer science papers with HypePaper. Use when someone asks for the best or latest method on a problem, the leading results on a benchmark, what a paper found, what to cite, or which papers to read first in a field.
+metadata:
+  openclaw:
+    homepage: https://hypepaper.app/docs/mcp?utm_source=clawhub&utm_medium=community
 ---
 
 # Find papers with HypePaper
@@ -18,3 +21,20 @@ In the answer:
 - Link every paper you name, using the link the tool returned.
 - Say what each paper does and why it matters before giving a number, and name the benchmark the number comes from.
 - If HypePaper has no record, say so. Do not fill the gap with a guess.
+
+## If the HypePaper tools are not connected
+
+The tools come from HypePaper's online server and need a HypePaper account. A free account works: it has 100 credits a month, and most tool calls use credits. Paid plans have more. Do not sign in for the user; show them these steps.
+
+In OpenClaw:
+
+```
+openclaw mcp set hypepaper '{"url":"https://api.hypepaper.app/api/v1/mcp/oauth","transport":"streamable-http","auth":"oauth"}'
+openclaw mcp login hypepaper
+```
+
+The second command prints a link. The user opens it, signs in to HypePaper and approves.
+
+For other assistants, follow the [setup guide](https://hypepaper.app/docs/mcp?utm_source=clawhub&utm_medium=community).
+
+What is sent: the search words, paper ids and questions needed for the request go to `api.hypepaper.app`. This skill runs no code on the user's computer. Most tools only read. `sota_alarm_watch`, `sota_alarm_unwatch` and `sota_alarm_ack` change the user's benchmark watches, and `library_synthesize_papers` and `library_compare_methods` save a note in their library, so use those five only when the user asks for it.
