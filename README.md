@@ -32,6 +32,24 @@ openclaw mcp set hypepaper '{"url":"https://api.hypepaper.app/api/v1/mcp/oauth",
 openclaw mcp login hypepaper
 ```
 
+Codex:
+
+```
+npx skills add ca1773130n/hypepaper-plugin
+codex mcp add hypepaper --url https://api.hypepaper.app/api/v1/mcp/oauth
+codex mcp login hypepaper
+```
+
+OpenCode:
+
+```
+npx skills add ca1773130n/hypepaper-plugin
+opencode mcp add hypepaper --url https://api.hypepaper.app/api/v1/mcp/oauth
+opencode mcp auth hypepaper
+```
+
+Any other assistant that reads skills: run `npx skills add ca1773130n/hypepaper-plugin`, then add `https://api.hypepaper.app/api/v1/mcp/oauth` as a remote MCP server that signs in with OAuth.
+
 Cursor: clone the repository into your local plugins folder, then restart Cursor:
 
 ```
