@@ -1,7 +1,7 @@
 {
   "name": "hypepaper",
   "version": "1.0.0",
-  "description": "Find the strongest recent AI and computer science papers on a problem, with links to every source.",
+  "description": "Find the strongest recent AI and computer science research papers on a problem, from arXiv and the major conferences, with links to every source.",
   "mcpServers": {
     "hypepaper": { "httpUrl": "https://api.hypepaper.app/api/v1/mcp/oauth" }
   }

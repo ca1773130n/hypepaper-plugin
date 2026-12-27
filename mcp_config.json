@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "hypepaper": { "serverUrl": "https://api.hypepaper.app/api/v1/mcp/oauth" }
+  }
+}
