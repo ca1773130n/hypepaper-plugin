@@ -19,6 +19,12 @@ Gemini CLI:
 gemini extensions install https://github.com/ca1773130n/hypepaper-plugin
 ```
 
+Antigravity:
+
+```
+agy plugin install https://github.com/ca1773130n/hypepaper-plugin
+```
+
 Hermes Agent:
 
 ```
