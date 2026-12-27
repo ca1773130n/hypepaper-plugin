@@ -25,6 +25,13 @@ Hermes Agent:
 hermes plugins install https://github.com/ca1773130n/hypepaper-plugin
 ```
 
+OpenClaw:
+
+```
+openclaw mcp set hypepaper '{"url":"https://api.hypepaper.app/api/v1/mcp/oauth","transport":"streamable-http","auth":"oauth"}'
+openclaw mcp login hypepaper
+```
+
 Cursor: clone the repository into your local plugins folder, then restart Cursor:
 
 ```
