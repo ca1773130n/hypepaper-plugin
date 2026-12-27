@@ -33,7 +33,21 @@ openclaw mcp set hypepaper '{"url":"https://api.hypepaper.app/api/v1/mcp/oauth",
 openclaw mcp login hypepaper
 ```
 
-The second command prints a link. The user opens it, signs in to HypePaper and approves.
+In Codex:
+
+```
+codex mcp add hypepaper --url https://api.hypepaper.app/api/v1/mcp/oauth
+codex mcp login hypepaper
+```
+
+In OpenCode:
+
+```
+opencode mcp add hypepaper --url https://api.hypepaper.app/api/v1/mcp/oauth
+opencode mcp auth hypepaper
+```
+
+The second command opens or prints a link. The user opens it, signs in to HypePaper and approves.
 
 For other assistants, follow the [setup guide](https://hypepaper.app/docs/mcp?utm_source=clawhub&utm_medium=community).
 
