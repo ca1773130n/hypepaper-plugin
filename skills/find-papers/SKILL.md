@@ -49,6 +49,6 @@ opencode mcp auth hypepaper
 
 The second command opens or prints a link. The user opens it, signs in to HypePaper and approves.
 
-For other assistants, follow the [setup guide](https://hypepaper.app/docs/mcp?utm_source=clawhub&utm_medium=community).
+For other assistants, follow the [setup guide](https://hypepaper.app/docs/mcp?utm_source=skill&utm_medium=community).
 
 What is sent: the search words, paper ids and questions needed for the request go to `api.hypepaper.app`. This skill runs no code on the user's computer. Most tools only read. `sota_alarm_watch`, `sota_alarm_unwatch` and `sota_alarm_ack` change the user's benchmark watches, and `library_synthesize_papers` and `library_compare_methods` save a note in their library, so use those five only when the user asks for it.
