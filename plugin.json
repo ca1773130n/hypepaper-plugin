@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "hypepaper",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Find the strongest recent AI and computer science papers on a problem, with links to every source.",
   "author": {
     "name": "HypePaper",

@@ -4,6 +4,8 @@ Ask your AI for the strongest recent papers on your problem and get answers with
 
 New papers in AI and computer science appear every day, and an assistant working from memory misses the latest ones. HypePaper reads them daily and keeps, for each research topic, what leads and why. This plugin connects your assistant to it.
 
+**Who runs it:** the publisher of this plugin also operates HypePaper, the hosted service it connects to, and sells its paid plans.
+
 ## Install
 
 Claude Code:
@@ -22,20 +24,22 @@ gemini extensions install https://github.com/ca1773130n/hypepaper-plugin
 Hermes Agent:
 
 ```
-hermes plugins install https://github.com/ca1773130n/hypepaper-plugin
+hermes plugins install https://github.com/ca1773130n/hypepaper-plugin/tree/hermes
 ```
 
 The first time it is used, your browser opens so you can sign in to HypePaper. A free account works.
 
 ## Try asking
 
-- What are the strongest recent papers on 3D Gaussian splatting?
-- Which methods lead on COCO object detection?
-- What did arXiv 1706.03762 propose, and why did it matter?
+Name HypePaper in your question. Without that, the skill tells your assistant to ask you before it sends a search or spends credits.
+
+- Use HypePaper to find the strongest recent papers on 3D Gaussian splatting.
+- Ask HypePaper which methods lead on COCO object detection.
+- Look up arXiv 1706.03762 in HypePaper: what did it propose, and why did it matter?
 
 ## What it sends
 
-Your assistant sends HypePaper the search words, paper ids and questions it needs for your request. Nothing runs on your computer: the plugin is one connection to `api.hypepaper.app` and one short instruction file that tells your assistant when to use it. Most tools only read. Five save something in your HypePaper account: `sota_alarm_watch`, `sota_alarm_unwatch` and `sota_alarm_ack` change your benchmark watches, and `library_synthesize_papers` and `library_compare_methods` save a note in your library.
+Your assistant sends HypePaper the search words, paper ids and questions it needs for your request. Nothing runs on your computer: the plugin is one connection to `api.hypepaper.app` and one short instruction file that tells your assistant to use it only when you choose HypePaper. Most tools only read. Five save something in your HypePaper account: `sota_alarm_watch`, `sota_alarm_unwatch` and `sota_alarm_ack` change your benchmark watches, and `library_synthesize_papers` and `library_compare_methods` save a note in your library.
 
 Most tool calls use your account's monthly credits. Every tool works on the free plan, which has 100 credits a month; paid plans have more. Answers written by HypePaper's AI cost extra credits.
 
