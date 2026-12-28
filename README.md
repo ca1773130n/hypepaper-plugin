@@ -76,6 +76,11 @@ The first time it is used, your browser opens so you can sign in to HypePaper. A
 - Which methods lead on COCO object detection?
 - What did arXiv 1706.03762 propose, and why did it matter?
 
+## Read without installing
+
+- [AI agents](https://hypepaper.app/fields/agents): the methods that lead this field right now, updated as new papers come in.
+- [Can you use a paper's code in your product?](https://blog.hypepaper.app/articles/paper-code-licence-guide) What the common licences allow, for the code and for the model weights.
+
 ## What it sends
 
 Your assistant sends HypePaper the search words, paper ids and questions it needs for your request. Nothing runs on your computer: the plugin is one connection to `api.hypepaper.app` and one short instruction file that tells your assistant when to use it. Most tools only read. Five save something in your HypePaper account: `sota_alarm_watch`, `sota_alarm_unwatch` and `sota_alarm_ack` change your benchmark watches, and `library_synthesize_papers` and `library_compare_methods` save a note in your library.
