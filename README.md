@@ -21,10 +21,10 @@ Gemini CLI:
 gemini extensions install https://github.com/ca1773130n/hypepaper-plugin
 ```
 
-Hermes Agent:
+Hermes Agent, from its plugin catalog:
 
 ```
-hermes plugins install https://github.com/ca1773130n/hypepaper-plugin/tree/hermes
+hermes plugins install hypepaper
 ```
 
 The first time it is used, your browser opens so you can sign in to HypePaper. A free account works.
