@@ -30,10 +30,10 @@ agy plugin install https://github.com/ca1773130n/hypepaper-plugin
 Hermes Agent:
 
 ```
-hermes plugins install https://github.com/ca1773130n/hypepaper-plugin/tree/hermes
+hermes plugins install https://github.com/ca1773130n/hypepaper-plugin --ref 436ea3c667bf73b0d8182267048e9cd4ec39c6f1
 ```
 
-In Hermes, name HypePaper in your question. The skill in that branch asks you before it sends a search or spends credits.
+In Hermes, name HypePaper in your question. The skill in that version asks you before it sends a search or spends credits.
 
 OpenClaw:
 
