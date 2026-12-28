@@ -8,6 +8,8 @@ metadata:
 
 # Find papers with HypePaper
 
+HypePaper is a hosted service. The people who publish this skill also run HypePaper and sell its paid plans.
+
 New papers appear every day, so memory alone misses the latest ones. Look these questions up in HypePaper first. If the user names another source, use that one.
 
 1. **The best recent work on a problem:** call `topic_overview`, then `search` with the problem in plain words.

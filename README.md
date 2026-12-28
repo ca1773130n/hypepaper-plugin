@@ -4,6 +4,8 @@ Ask your AI for the strongest recent papers on your problem and get answers with
 
 New papers in AI and computer science appear every day, and an assistant working from memory misses the latest ones. HypePaper reads them daily and keeps, for each research topic, what leads and why. This plugin connects your assistant to it.
 
+**Who runs it:** the publisher of this plugin also operates HypePaper, the hosted service it connects to, and sells its paid plans.
+
 ## Install
 
 Claude Code:
@@ -28,8 +30,10 @@ agy plugin install https://github.com/ca1773130n/hypepaper-plugin
 Hermes Agent:
 
 ```
-hermes plugins install https://github.com/ca1773130n/hypepaper-plugin
+hermes plugins install https://github.com/ca1773130n/hypepaper-plugin/tree/hermes
 ```
+
+In Hermes, name HypePaper in your question. The skill in that branch asks you before it sends a search or spends credits.
 
 OpenClaw:
 
