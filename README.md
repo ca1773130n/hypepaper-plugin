@@ -1,8 +1,8 @@
 # HypePaper
 
-Ask your AI for the strongest recent papers on your problem and get answers with a link to every source.
+**Meet your first academic research assistant.**
 
-New papers in AI and computer science appear every day, and an assistant working from memory misses the latest ones. HypePaper reads them daily and keeps, for each research topic, what leads and why. This plugin connects your assistant to it.
+It reads new papers every day and keeps, for each research topic, what leads and why. This plugin brings it into the AI you already use: ask about a problem and it finds the strongest recent papers, with a link to every source.
 
 **Who runs it:** the publisher of this plugin also operates HypePaper, the hosted service it connects to, and sells its paid plans.
 

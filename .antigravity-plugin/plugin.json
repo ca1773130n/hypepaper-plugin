@@ -3,7 +3,7 @@
   "name": "hypepaper",
   "displayName": "HypePaper",
   "version": "1.0.0",
-  "description": "Find the strongest recent AI and computer science research papers on a problem, from arXiv and the major conferences, with links to every source.",
+  "description": "Your first academic research assistant, inside your own AI. It finds the strongest recent AI and computer science papers on your problem, from arXiv and the major conferences, and links every source.",
   "logo": ".claude-plugin/icon.png",
   "suggestedPrompts": [
     "What are the strongest recent papers on 3D Gaussian splatting?",
