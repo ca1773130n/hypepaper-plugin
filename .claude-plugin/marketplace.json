@@ -1,6 +1,6 @@
 {
   "name": "hypepaper",
-  "description": "HypePaper's plugin: recent AI and computer science papers, with links to every source.",
+  "description": "Your first academic research assistant, inside your own AI. It finds the strongest recent AI and computer science papers on your problem, from arXiv and the major conferences, and links every source.",
   "owner": {
     "name": "HypePaper",
     "email": "support@hypepaper.app"
@@ -9,7 +9,7 @@
     {
       "name": "hypepaper",
       "source": "./",
-      "description": "Find the strongest recent AI and computer science papers on a problem, with links to every source."
+      "description": "Your first academic research assistant, inside your own AI. It finds the strongest recent AI and computer science papers on your problem, from arXiv and the major conferences, and links every source."
     }
   ]
 }
